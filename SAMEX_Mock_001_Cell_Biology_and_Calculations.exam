@@ -1,0 +1,1732 @@
+ExamSim.register({
+  "format": 2,
+  "id": "samex-cell-maths-001",
+  "title": "SAMEX MOCK 001 — Cell Biology and Numerical Evaluation",
+  "description": "100-question practice exam. Questions 1–75 cover cell structure and cell division. Questions 76–100 cover numerical evaluation and basic calculation skills. Each question has one correct answer and an explanation.",
+  "version": "1.0",
+  "settings": {
+    "passThreshold": 50,
+    "shuffleOptions": false,
+    "timePerQuestionSec": 60
+  },
+  "topics": {
+    "cell-membrane": "Cell membrane and transport",
+    "cell-organelles": "Cell organelles",
+    "cell-structure": "Cell structure",
+    "cell-division": "Cell division",
+    "numerical-evaluation": "Numerical evaluation"
+  },
+  "modes": [
+    {
+      "id": "full-mock",
+      "name": "Full 100-question mock (60 minutes)",
+      "selection": "random",
+      "exam": true,
+      "count": 100,
+      "timeSec": 2700,
+      "passThreshold": 50
+    }
+  ],
+  "questions": [
+    {
+      "id": "q001",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement best explains why the plasma membrane is described as selectively permeable?",
+      "options": [
+        "It allows every dissolved substance to cross at the same rate.",
+        "It regulates movement of substances into and out of the cell according to the cell's needs.",
+        "It prevents all water molecules from entering the cell.",
+        "It is made entirely of cellulose and therefore forms a rigid barrier."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Selective permeability means the membrane controls which substances cross, and how readily they cross."
+    },
+    {
+      "id": "q002",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "In the fluid-mosaic model, the term 'fluid' mainly refers to the ability of which components to move laterally within the membrane?",
+      "options": [
+        "Phospholipids and many membrane proteins",
+        "Chromosomes and nucleoli",
+        "Cellulose fibres and starch grains",
+        "Ribosomal subunits and DNA"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Many phospholipids and proteins can move sideways within the bilayer, giving the membrane flexibility."
+    },
+    {
+      "id": "q003",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A cell is placed in a solution with a lower water potential than its cytoplasm. What is the most likely immediate effect?",
+      "options": [
+        "Water enters the cell by osmosis.",
+        "Water leaves the cell by osmosis.",
+        "Solute particles stop moving completely.",
+        "The cell membrane becomes freely permeable to all solutes."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Water moves by osmosis from higher water potential to lower water potential, so it leaves the cell."
+    },
+    {
+      "id": "q004",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which feature most directly enables a phospholipid molecule to form a bilayer in an aqueous environment?",
+      "options": [
+        "Both ends are strongly hydrophobic.",
+        "The phosphate head is hydrophilic while the fatty-acid tails are hydrophobic.",
+        "The molecule contains a cellulose chain.",
+        "Its tails dissolve readily in water."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Hydrophilic heads face the watery surroundings while hydrophobic tails point inward."
+    },
+    {
+      "id": "q005",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A substance crosses a membrane down its concentration gradient with the assistance of a carrier protein but without ATP use. This is",
+      "options": [
+        "active transport.",
+        "facilitated diffusion.",
+        "phagocytosis.",
+        "exocytosis."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Facilitated diffusion uses membrane proteins but moves substances down their gradient without metabolic energy."
+    },
+    {
+      "id": "q006",
+      "topic": "cell-membrane",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which observation would provide the strongest evidence that a substance entered a cell by active transport?",
+      "options": [
+        "Its movement was down the concentration gradient and continued after ATP production stopped.",
+        "Its movement was against the concentration gradient and decreased when ATP production was inhibited.",
+        "It crossed only through a temporary vesicle.",
+        "It moved from a region of higher water potential to lower water potential."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Active transport moves substances against a gradient and requires energy, commonly from ATP."
+    },
+    {
+      "id": "q007",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which combination correctly matches an organelle with its principal function?",
+      "options": [
+        "Ribosome — intracellular digestion",
+        "Lysosome — hydrolysis of worn-out cell components",
+        "Golgi apparatus — replication of nuclear DNA",
+        "Nucleolus — aerobic respiration"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Lysosomes contain hydrolytic enzymes that digest materials and recycle cell components."
+    },
+    {
+      "id": "q008",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A pancreatic cell produces and secretes large quantities of protein enzymes. Which pathway best represents the movement of a newly synthesised secretory protein?",
+      "options": [
+        "Free ribosome → nucleus → lysosome → cell wall",
+        "Rough ER → transport vesicle → Golgi apparatus → secretory vesicle",
+        "Smooth ER → chloroplast → vacuole → nucleolus",
+        "Golgi apparatus → chromosome → rough ER → mitochondrion"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Secretory proteins are synthesised on rough-ER-bound ribosomes, processed in the Golgi and packaged into vesicles."
+    },
+    {
+      "id": "q009",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A cell has abundant rough endoplasmic reticulum. Which activity is it most likely specialised for?",
+      "options": [
+        "Synthesis and initial processing of proteins for secretion or membranes",
+        "Storage of hereditary information in chromosomes",
+        "Photosynthesis using chlorophyll",
+        "Production of spindle fibres only"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Rough ER bears ribosomes and is prominent in cells making proteins for secretion or membranes."
+    },
+    {
+      "id": "q010",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement distinguishes smooth endoplasmic reticulum from rough endoplasmic reticulum?",
+      "options": [
+        "Smooth ER lacks attached ribosomes and is involved in lipid synthesis and detoxification.",
+        "Smooth ER contains chromosomes while rough ER contains chlorophyll.",
+        "Rough ER performs all ATP production while smooth ER performs osmosis.",
+        "Rough ER is found only in prokaryotes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Smooth ER lacks ribosomes and commonly participates in lipid metabolism and detoxification."
+    },
+    {
+      "id": "q011",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The Golgi apparatus is especially important because it",
+      "options": [
+        "translates mRNA into polypeptides.",
+        "modifies, sorts and packages proteins and lipids.",
+        "contains the genes controlling all cell activities.",
+        "produces oxygen during photosynthesis."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The Golgi modifies and sorts molecules received from the ER and packages them for destinations."
+    },
+    {
+      "id": "q012",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which organelle contains enzymes that break down hydrogen peroxide into water and oxygen?",
+      "options": [
+        "Peroxisome",
+        "Ribosome",
+        "Nucleolus",
+        "Centrosome"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Peroxisomes contain catalase and other enzymes involved in oxidative reactions and detoxification."
+    },
+    {
+      "id": "q013",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A cell that requires a large amount of ATP for active transport would generally contain many",
+      "options": [
+        "mitochondria.",
+        "large starch grains.",
+        "nucleoli only.",
+        "cellulose microfibrils."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Mitochondria generate much of the ATP used in energy-requiring cellular processes."
+    },
+    {
+      "id": "q014",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about mitochondria is correct?",
+      "options": [
+        "They are bounded by one membrane and contain no genetic material.",
+        "They have a double membrane, their own DNA and ribosomes.",
+        "They occur only in photosynthetic cells.",
+        "Their inner membrane is smooth and forms no folds."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Mitochondria have outer and inner membranes, circular DNA and ribosomes; inner folds are cristae."
+    },
+    {
+      "id": "q015",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The folds of the inner mitochondrial membrane are called cristae. Their main advantage is that they",
+      "options": [
+        "increase surface area for reactions involved in ATP production.",
+        "store starch for later photosynthesis.",
+        "allow chromosomes to attach during mitosis.",
+        "prevent oxygen from entering the organelle."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Cristae increase the membrane surface available for respiratory electron transport and ATP synthesis."
+    },
+    {
+      "id": "q016",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which structure is present in plant cells and many algal cells but absent from animal cells?",
+      "options": [
+        "Chloroplast",
+        "Mitochondrion",
+        "Plasma membrane",
+        "Ribosome"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Chloroplasts carry out photosynthesis and occur in plants and many algae, not typical animal cells."
+    },
+    {
+      "id": "q017",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The grana of a chloroplast are",
+      "options": [
+        "stacks of thylakoid membranes.",
+        "clusters of free ribosomes.",
+        "folds of the nuclear envelope.",
+        "pores in the cell wall."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Grana are stacks of thylakoids, whose membranes contain chlorophyll and components of the light-dependent reactions."
+    },
+    {
+      "id": "q018",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which chloroplast region contains the enzymes for the Calvin cycle?",
+      "options": [
+        "Stroma",
+        "Granum lumen",
+        "Outer membrane space",
+        "Thylakoid membrane only"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The stroma is the fluid matrix containing enzymes used in carbon fixation and sugar formation."
+    },
+    {
+      "id": "q019",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A mature mammalian red blood cell lacks a nucleus. The most direct consequence is that it",
+      "options": [
+        "cannot carry out any metabolic reaction.",
+        "cannot divide and has limited ability to synthesise new proteins.",
+        "contains no plasma membrane.",
+        "must contain chloroplasts to produce ATP."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Without a nucleus it cannot divide or transcribe new nuclear genes; it retains a membrane and some metabolic activity."
+    },
+    {
+      "id": "q020",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The nucleolus is chiefly involved in",
+      "options": [
+        "assembly of ribosomal subunits.",
+        "breakdown of fatty acids.",
+        "formation of the cell plate.",
+        "production of spindle microtubules."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The nucleolus synthesises rRNA and assembles ribosomal subunits."
+    },
+    {
+      "id": "q021",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which structure controls the movement of materials between the nucleus and cytoplasm?",
+      "options": [
+        "Nuclear pores",
+        "Cristae",
+        "Thylakoids",
+        "Plasmodesmata only"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nuclear pore complexes regulate transport of RNA, proteins and other molecules across the nuclear envelope."
+    },
+    {
+      "id": "q022",
+      "topic": "cell-organelles",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The nuclear envelope is described as double because it",
+      "options": [
+        "consists of two membranes surrounding the nucleus.",
+        "contains two complete sets of chromosomes in every cell.",
+        "has two nucleoli in all cells.",
+        "is made of two cell walls."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The nuclear envelope consists of inner and outer membranes and contains nuclear pores."
+    },
+    {
+      "id": "q023",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which feature is shared by prokaryotic and eukaryotic cells?",
+      "options": [
+        "A membrane-bound nucleus",
+        "Membrane-bound mitochondria",
+        "Cytoplasm, plasma membrane and ribosomes",
+        "A Golgi apparatus"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Both cell types possess cytoplasm, a plasma membrane and ribosomes; prokaryotes lack membrane-bound organelles."
+    },
+    {
+      "id": "q024",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement correctly describes a typical prokaryotic nucleoid?",
+      "options": [
+        "It is a membrane-bound nucleus containing linear chromosomes.",
+        "It is a region of cytoplasm where the main circular DNA molecule is located.",
+        "It is a vesicle containing digestive enzymes.",
+        "It is a stack of flattened sacs."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The nucleoid is a non-membrane-bound region containing the prokaryotic chromosome."
+    },
+    {
+      "id": "q025",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A bacterial cell wall differs from a plant cell wall because the bacterial wall typically contains",
+      "options": [
+        "peptidoglycan.",
+        "cellulose microfibrils.",
+        "chitin.",
+        "lignin as its main component."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Most bacterial cell walls contain peptidoglycan, whereas plant cell walls are mainly cellulose."
+    },
+    {
+      "id": "q026",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which structure is chiefly responsible for maintaining the shape and providing mechanical support in a typical plant cell?",
+      "options": [
+        "Cell wall",
+        "Nucleolus",
+        "Ribosome",
+        "Golgi vesicle"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The cellulose-rich cell wall provides support, protection and shape."
+    },
+    {
+      "id": "q027",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Plasmodesmata are important because they",
+      "options": [
+        "connect the cytoplasm of adjacent plant cells.",
+        "separate the two chromatids of a chromosome.",
+        "digest pathogens inside lysosomes.",
+        "produce ATP in the cytoplasm."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Plasmodesmata are channels through plant cell walls that connect neighbouring cytoplasms."
+    },
+    {
+      "id": "q028",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The large central vacuole of a mature plant cell contributes directly to",
+      "options": [
+        "turgor pressure and storage.",
+        "chromosome replication only.",
+        "protein translation only.",
+        "formation of bacterial endospores."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The vacuole stores cell sap and helps maintain turgor pressure against the cell wall."
+    },
+    {
+      "id": "q029",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A plant cell placed in a strongly hypertonic solution may undergo plasmolysis. This means",
+      "options": [
+        "the protoplast shrinks away from the cell wall as water leaves.",
+        "the cell wall dissolves and the nucleus divides.",
+        "water enters until the membrane bursts.",
+        "chloroplasts become mitochondria."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Water leaves the cell by osmosis, causing the protoplast to shrink away from the rigid wall."
+    },
+    {
+      "id": "q030",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about ribosomes is accurate?",
+      "options": [
+        "They are the sites of protein synthesis and occur in both prokaryotes and eukaryotes.",
+        "They are membrane-bound organelles found only in animals.",
+        "They store the cell's hereditary information.",
+        "They are the principal sites of lipid digestion."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ribosomes translate mRNA into polypeptides and are found in all cells."
+    },
+    {
+      "id": "q031",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A eukaryotic cell differs from a prokaryotic cell principally by possessing",
+      "options": [
+        "a plasma membrane.",
+        "cytoplasm.",
+        "a membrane-bound nucleus and membrane-bound organelles.",
+        "ribosomes."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Eukaryotes have a membrane-bound nucleus and organelles; both cell types have membranes, cytoplasm and ribosomes."
+    },
+    {
+      "id": "q032",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about the cytoskeleton is correct?",
+      "options": [
+        "It is a network of protein filaments involved in shape, internal organisation and movement.",
+        "It is a cellulose layer outside the plasma membrane.",
+        "It is the fluid inside the nucleus only.",
+        "It is a collection of digestive enzymes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Microfilaments, intermediate filaments and microtubules support cell shape, transport and movement."
+    },
+    {
+      "id": "q033",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Microtubules are especially important during cell division because they",
+      "options": [
+        "form spindle fibres that interact with chromosomes.",
+        "synthesise DNA bases.",
+        "form the phospholipid bilayer.",
+        "convert glucose directly into starch."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Spindle microtubules attach to chromosome kinetochores and help move chromosomes."
+    },
+    {
+      "id": "q034",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which pair is correctly matched?",
+      "options": [
+        "Cilia — movement of fluid over a cell surface",
+        "Flagella — intracellular digestion",
+        "Microvilli — chromosome separation",
+        "Centrioles — photosynthesis"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Cilia beat to move fluid or propel cells; the other pairings are incorrect."
+    },
+    {
+      "id": "q035",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Microvilli increase the efficiency of absorption mainly by",
+      "options": [
+        "increasing the cell surface area.",
+        "reducing the number of membrane proteins.",
+        "preventing diffusion across the membrane.",
+        "destroying the cytoplasm."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Microvilli are membrane projections that increase surface area for absorption."
+    },
+    {
+      "id": "q036",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which organelle is most directly associated with the formation of lysosomes and secretory vesicles?",
+      "options": [
+        "Golgi apparatus",
+        "Nucleolus",
+        "Centriole",
+        "Chloroplast stroma"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The Golgi modifies and packages materials into vesicles, including lysosomes and secretory vesicles."
+    },
+    {
+      "id": "q037",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "An animal cell is placed in distilled water. If the membrane is intact, the likely result is that the cell",
+      "options": [
+        "gains water and may swell or burst.",
+        "loses water and becomes plasmolysed.",
+        "remains unchanged because water cannot cross membranes.",
+        "converts its membrane into a cell wall."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Distilled water is hypotonic relative to cytoplasm, so water enters by osmosis."
+    },
+    {
+      "id": "q038",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which process involves a cell engulfing a large solid particle into a vesicle?",
+      "options": [
+        "Phagocytosis",
+        "Osmosis",
+        "Simple diffusion",
+        "Transcription"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Phagocytosis is a form of endocytosis in which a cell engulfs large solid particles."
+    },
+    {
+      "id": "q039",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The release of materials from a cell when a vesicle fuses with the plasma membrane is",
+      "options": [
+        "exocytosis.",
+        "endocytosis.",
+        "osmosis.",
+        "plasmolysis."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "During exocytosis, vesicles fuse with the plasma membrane and discharge their contents outside."
+    },
+    {
+      "id": "q040",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about diffusion is correct?",
+      "options": [
+        "Net movement occurs down a concentration gradient due to random molecular motion.",
+        "It always requires ATP.",
+        "It occurs only in living cells.",
+        "It moves particles from lower to higher concentration without energy."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Diffusion is the net movement of particles from higher to lower concentration due to random motion."
+    },
+    {
+      "id": "q041",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Osmosis is best defined as the net movement of",
+      "options": [
+        "water through a selectively permeable membrane from higher water potential to lower water potential.",
+        "solute from lower concentration to higher concentration using ATP.",
+        "any gas through an impermeable membrane.",
+        "proteins from the nucleus to ribosomes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Osmosis is water movement across a selectively permeable membrane down a water-potential gradient."
+    },
+    {
+      "id": "q042",
+      "topic": "cell-structure",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which process would be most directly affected if a cell's ATP supply suddenly became unavailable?",
+      "options": [
+        "Active transport against a concentration gradient",
+        "Simple diffusion of oxygen",
+        "Osmosis of water",
+        "Movement of carbon dioxide down its gradient"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Active transport requires energy; simple diffusion and osmosis are passive processes."
+    },
+    {
+      "id": "q043",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Before a typical somatic cell begins mitosis, DNA replication occurs during which part of the cell cycle?",
+      "options": [
+        "G1 phase",
+        "S phase of interphase",
+        "G2 phase only",
+        "Cytokinesis"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "DNA is replicated during the synthesis (S) phase of interphase, before mitosis."
+    },
+    {
+      "id": "q044",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A chromosome that has replicated consists of",
+      "options": [
+        "two sister chromatids joined at a centromere.",
+        "two homologous chromosomes joined at their telomeres.",
+        "four unrelated chromatids.",
+        "one chromatid without DNA."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "After replication, each chromosome has two identical sister chromatids joined at the centromere region."
+    },
+    {
+      "id": "q045",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "During which stage of mitosis do chromosomes become attached to spindle microtubules at their kinetochores and align at the equator?",
+      "options": [
+        "Prophase",
+        "Metaphase",
+        "Anaphase",
+        "Telophase"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "At metaphase, chromosomes align at the metaphase plate with kinetochores attached to spindle microtubules."
+    },
+    {
+      "id": "q046",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The separation of sister chromatids and their movement towards opposite poles characterise",
+      "options": [
+        "prophase.",
+        "metaphase.",
+        "anaphase.",
+        "telophase."
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Anaphase begins when sister chromatids separate and move to opposite poles."
+    },
+    {
+      "id": "q047",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which event is most characteristic of telophase in mitosis?",
+      "options": [
+        "Chromosomes align at the equator.",
+        "Nuclear envelopes reform around the chromosome sets.",
+        "DNA replication begins.",
+        "Homologous chromosomes pair and cross over."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "During telophase, nuclear envelopes reform and chromosomes begin to decondense."
+    },
+    {
+      "id": "q048",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Cytokinesis in an animal cell usually occurs by",
+      "options": [
+        "formation of a cleavage furrow that constricts the cell.",
+        "formation of a cell plate from the centre outward.",
+        "dissolution of the plasma membrane.",
+        "separation of homologous chromosomes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "An actin-myosin contractile ring forms a cleavage furrow in animal cells."
+    },
+    {
+      "id": "q049",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "In most plant cells, cytokinesis involves",
+      "options": [
+        "a cell plate forming between the daughter nuclei.",
+        "a cleavage furrow cutting through the cell wall.",
+        "fusion of the two nuclei.",
+        "loss of all plasma membranes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Golgi-derived vesicles fuse at the centre to form a cell plate that develops into new membranes and wall."
+    },
+    {
+      "id": "q050",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The main biological significance of mitosis in a multicellular organism is",
+      "options": [
+        "growth, tissue repair and replacement while maintaining chromosome number.",
+        "production of gametes with half the chromosome number.",
+        "generation of genetic variation by crossing over.",
+        "reduction of chromosome number in every body cell."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Mitosis produces genetically similar daughter cells with the same chromosome number, supporting growth and repair."
+    },
+    {
+      "id": "q051",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A diploid organism has 2n = 16 chromosomes. How many chromosomes will each daughter nucleus normally contain after mitosis?",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "4"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Mitosis maintains chromosome number, so each daughter nucleus has 16 chromosomes."
+    },
+    {
+      "id": "q052",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A cell has 12 chromosomes at the beginning of mitosis. At metaphase, how many chromatids are present in total?",
+      "options": [
+        "6",
+        "12",
+        "24",
+        "48"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Each of the 12 replicated chromosomes consists of two sister chromatids, giving 24 chromatids."
+    },
+    {
+      "id": "q053",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement correctly distinguishes mitosis from meiosis?",
+      "options": [
+        "Mitosis normally involves one nuclear division; meiosis involves two successive nuclear divisions.",
+        "Mitosis always halves chromosome number; meiosis maintains it.",
+        "Crossing over is a normal feature of mitotic prophase.",
+        "Mitosis produces four haploid daughter cells."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Meiosis consists of meiosis I and II, while mitosis has one nuclear division."
+    },
+    {
+      "id": "q054",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Synapsis of homologous chromosomes occurs during",
+      "options": [
+        "prophase I of meiosis.",
+        "metaphase II of meiosis.",
+        "anaphase of mitosis.",
+        "telophase II only."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Homologous chromosomes pair during prophase I, forming bivalents."
+    },
+    {
+      "id": "q055",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Crossing over normally occurs between",
+      "options": [
+        "non-sister chromatids of homologous chromosomes.",
+        "sister chromatids of the same chromosome only.",
+        "two unrelated chromosomes.",
+        "chromatids of two daughter cells after cytokinesis."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Crossing over exchanges DNA segments between non-sister chromatids of homologous chromosomes during prophase I."
+    },
+    {
+      "id": "q056",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The principal outcome of meiosis I is the",
+      "options": [
+        "separation of homologous chromosomes into two cells.",
+        "separation of sister chromatids into four cells.",
+        "replication of all DNA for a second time.",
+        "formation of two genetically identical diploid cells."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Meiosis I is the reductional division: homologous chromosomes separate while sister chromatids remain joined."
+    },
+    {
+      "id": "q057",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "During meiosis II, the structures that separate are",
+      "options": [
+        "homologous chromosome pairs.",
+        "sister chromatids.",
+        "bivalents before synapsis.",
+        "the two cell walls."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Meiosis II resembles mitosis because sister chromatids separate."
+    },
+    {
+      "id": "q058",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A diploid cell with 2n = 10 undergoes meiosis. Each normal gamete produced will contain",
+      "options": [
+        "5 chromosomes.",
+        "10 chromosomes.",
+        "20 chromosomes.",
+        "2 chromosomes."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Meiosis halves the chromosome number, producing haploid cells with n = 5."
+    },
+    {
+      "id": "q059",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Independent assortment contributes to genetic variation because",
+      "options": [
+        "maternal and paternal homologues orient randomly at metaphase I.",
+        "DNA replication always produces mutations.",
+        "sister chromatids never separate.",
+        "cytokinesis doubles chromosome number."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Random orientation of homologous pairs at metaphase I creates different combinations of maternal and paternal chromosomes."
+    },
+    {
+      "id": "q060",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A failure of homologous chromosomes to separate during meiosis I is called",
+      "options": [
+        "nondisjunction.",
+        "synapsis.",
+        "cytokinesis.",
+        "transcription."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Nondisjunction is the failure of chromosomes or chromatids to separate properly during cell division."
+    },
+    {
+      "id": "q061",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "If nondisjunction occurs in meiosis I and meiosis II proceeds normally, the resulting gametes are typically",
+      "options": [
+        "two normal and two abnormal.",
+        "four abnormal, with chromosome numbers n+1 or n−1.",
+        "four normal haploid gametes.",
+        "two diploid and two tetraploid gametes."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Meiosis I nondisjunction sends both homologues to one pole, producing four gametes with abnormal chromosome numbers."
+    },
+    {
+      "id": "q062",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which event is unique to meiosis and is a major source of new allele combinations?",
+      "options": [
+        "Crossing over between homologous chromosomes",
+        "DNA replication in S phase",
+        "Chromosome condensation",
+        "Formation of a spindle"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Crossing over during prophase I recombines alleles between homologous chromosomes."
+    },
+    {
+      "id": "q063",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Why is meiosis described as a reduction division?",
+      "options": [
+        "It reduces the chromosome number from diploid to haploid.",
+        "It reduces the cell size without changing chromosome number.",
+        "It reduces the number of genes in every chromosome.",
+        "It reduces DNA replication to zero."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Meiosis I separates homologous chromosomes, reducing chromosome sets from two to one."
+    },
+    {
+      "id": "q064",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which sequence gives the correct order of the main stages of mitosis?",
+      "options": [
+        "Metaphase → prophase → telophase → anaphase",
+        "Prophase → metaphase → anaphase → telophase",
+        "Anaphase → prophase → metaphase → telophase",
+        "Telophase → metaphase → prophase → anaphase"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The usual sequence is prophase, metaphase, anaphase and telophase."
+    },
+    {
+      "id": "q065",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which cell-cycle checkpoint primarily verifies that DNA replication has been completed and the cell is ready to enter mitosis?",
+      "options": [
+        "G1 checkpoint",
+        "G2 checkpoint",
+        "Spindle checkpoint only",
+        "Cytokinesis checkpoint"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "The G2 checkpoint checks DNA replication and damage before the cell enters mitosis."
+    },
+    {
+      "id": "q066",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "The spindle assembly checkpoint helps prevent",
+      "options": [
+        "anaphase beginning before chromosomes are properly attached to spindle microtubules.",
+        "DNA replication during S phase.",
+        "protein synthesis in the cytoplasm.",
+        "formation of the nuclear envelope in telophase."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "The checkpoint delays anaphase until chromosomes are correctly attached to the spindle."
+    },
+    {
+      "id": "q067",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A mutation that disables proteins controlling the cell cycle may lead to",
+      "options": [
+        "uncontrolled cell division.",
+        "permanent prevention of all diffusion.",
+        "conversion of mitochondria into chloroplasts.",
+        "automatic formation of a cell wall in animals."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Defective cell-cycle regulation can allow cells to divide uncontrollably, contributing to cancer."
+    },
+    {
+      "id": "q068",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about chromosome number and DNA amount is correct immediately after S phase but before mitosis?",
+      "options": [
+        "Chromosome number has doubled, but DNA amount is unchanged.",
+        "Chromosome number is unchanged, but DNA amount has doubled.",
+        "Both chromosome number and DNA amount have halved.",
+        "Both chromosome number and DNA amount are zero."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "DNA replication doubles DNA content and chromatid number, but chromosomes are still counted by centromeres, so chromosome number remains the same."
+    },
+    {
+      "id": "q069",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A cell in G1 has 2n = 6 chromosomes. After S phase, before mitosis, it contains",
+      "options": [
+        "6 chromosomes and 6 chromatids.",
+        "6 chromosomes and 12 chromatids.",
+        "12 chromosomes and 12 chromatids.",
+        "3 chromosomes and 6 chromatids."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Replication creates two sister chromatids per chromosome while the centromere count remains six."
+    },
+    {
+      "id": "q070",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement best explains why meiosis is essential in sexual reproduction?",
+      "options": [
+        "It maintains the species chromosome number across generations when haploid gametes fuse.",
+        "It produces genetically identical body cells for growth.",
+        "It prevents fertilisation from occurring.",
+        "It doubles the chromosome number in every gamete."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Haploid gametes fuse at fertilisation to restore the diploid chromosome number."
+    },
+    {
+      "id": "q071",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "In a species with 2n = 14, how many bivalents are expected at metaphase I of meiosis?",
+      "options": [
+        "7",
+        "14",
+        "28",
+        "3"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "There are seven homologous pairs in a diploid cell with 14 chromosomes, so seven bivalents form."
+    },
+    {
+      "id": "q072",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which statement about chromatids at anaphase I of meiosis is correct?",
+      "options": [
+        "Sister chromatids separate at the centromere.",
+        "Homologous chromosomes separate, while sister chromatids remain joined.",
+        "All chromatids replicate again.",
+        "Chromosomes disappear permanently."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Anaphase I separates homologous chromosomes; centromeres generally do not divide until anaphase II."
+    },
+    {
+      "id": "q073",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A plant root-tip cell is commonly used to observe mitosis because root tips contain",
+      "options": [
+        "actively dividing meristematic cells.",
+        "only dead xylem vessels.",
+        "mature guard cells only.",
+        "cells that never replicate DNA."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Root tips contain meristems where cells divide actively for growth."
+    },
+    {
+      "id": "q074",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "Which feature would identify a cell undergoing meiosis rather than ordinary mitosis?",
+      "options": [
+        "Pairing of homologous chromosomes to form bivalents",
+        "Condensation of chromosomes",
+        "Formation of spindle fibres",
+        "Disappearance of the nucleolus"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Synapsis and bivalent formation are characteristic of prophase I of meiosis."
+    },
+    {
+      "id": "q075",
+      "topic": "cell-division",
+      "type": "single",
+      "difficulty": 3,
+      "text": "A normal human somatic cell has 46 chromosomes. At metaphase of mitosis, it contains",
+      "options": [
+        "23 chromosomes, each with two chromatids.",
+        "46 chromosomes, each with two chromatids.",
+        "92 chromosomes, each with one chromatid.",
+        "46 chromatids in total."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "There are 46 replicated chromosomes, each made of two sister chromatids, for 92 chromatids total."
+    },
+    {
+      "id": "q076",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: 18 + 6 × (5 − 2)² ÷ 3.",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "42"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Brackets: 5−2=3; square: 9; multiplication and division left to right: 6×9÷3=18; then 18+18=36."
+    },
+    {
+      "id": "q077",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: (48 ÷ 6) × [7 − (3 + 1)] + 5.",
+      "options": [
+        "21",
+        "29",
+        "37",
+        "45"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "3+1=4; 7−4=3; 48÷6=8; 8×3+5=29."
+    },
+    {
+      "id": "q078",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Simplify: 3² + 4² − 2(5 + 1).",
+      "options": [
+        "13",
+        "15",
+        "19",
+        "25"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "3²=9 and 4²=16; 2×6=12; 9+16−12=13."
+    },
+    {
+      "id": "q079",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "If x = 4 and y = 3, evaluate 2x² − 3y + 5.",
+      "options": [
+        "28",
+        "30",
+        "32",
+        "34"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "2×16−9+5=32−9+5=28."
+    },
+    {
+      "id": "q080",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: 5[12 − 2(3 + 1)] + 7.",
+      "options": [
+        "17",
+        "27",
+        "37",
+        "47"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "3+1=4; 2×4=8; 12−8=4; 5×4+7=27."
+    },
+    {
+      "id": "q081",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A number is multiplied by 4, then 7 is subtracted; the result is 29. What was the number?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Let n be the number: 4n−7=29, so 4n=36 and n=9."
+    },
+    {
+      "id": "q082",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: ¾ of 64 + ⅖ of 50.",
+      "options": [
+        "58",
+        "62",
+        "68",
+        "72"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "¾×64=48 and ⅖×50=20; total = 68."
+    },
+    {
+      "id": "q083",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Simplify the ratio 84:126 to its lowest terms.",
+      "options": [
+        "2:3",
+        "3:2",
+        "4:7",
+        "6:9"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Divide both terms by their greatest common divisor, 42: 84:126 = 2:3."
+    },
+    {
+      "id": "q084",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A value increases from 80 to 100. What is the percentage increase?",
+      "options": [
+        "20%",
+        "25%",
+        "30%",
+        "40%"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Increase = 20; percentage increase = 20/80 × 100 = 25%."
+    },
+    {
+      "id": "q085",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: (2.4 × 0.5) + (3.6 ÷ 0.6).",
+      "options": [
+        "6.2",
+        "7.2",
+        "8.2",
+        "9.2"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "2.4×0.5=1.2; 3.6÷0.6=6; total = 7.2."
+    },
+    {
+      "id": "q086",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "If 5 pens cost ₦750 at the same unit price, what is the cost of 8 pens?",
+      "options": [
+        "₦1,000",
+        "₦1,100",
+        "₦1,200",
+        "₦1,250"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "One pen costs ₦750÷5=₦150; eight cost 8×₦150=₦1,200."
+    },
+    {
+      "id": "q087",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: 2³ × 3² ÷ 6 + 4.",
+      "options": [
+        "12",
+        "16",
+        "22",
+        "28"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "2³=8; 3²=9; 8×9÷6+4 = 72÷6+4 = 16."
+    },
+    {
+      "id": "q088",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A student scores 36 out of 45. What percentage score is this?",
+      "options": [
+        "70%",
+        "75%",
+        "80%",
+        "85%"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "36/45×100 = 80%."
+    },
+    {
+      "id": "q089",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: 7.5 − 2.8 + 1.35.",
+      "options": [
+        "5.95",
+        "6.05",
+        "6.15",
+        "6.25"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "7.5−2.8=4.7; 4.7+1.35=6.05."
+    },
+    {
+      "id": "q090",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Find the value of 5/6 ÷ 10/9.",
+      "options": [
+        "¾",
+        "⁴⁄₅",
+        "⁵⁄₄",
+        "⁹⁄₁₂"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "5/6 ÷ 10/9 = 5/6 × 9/10 = 45/60 = 3/4."
+    },
+    {
+      "id": "q091",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: √196 + ∛125 − 2².",
+      "options": [
+        "13",
+        "15",
+        "17",
+        "19"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "√196=14; ∛125=5; 2²=4; 14+5−4=15."
+    },
+    {
+      "id": "q092",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "If 3a + 2 = 23, find the value of 2a − 1.",
+      "options": [
+        "11",
+        "13",
+        "15",
+        "17"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "3a=21, so a=7; 2a−1=14−1=13."
+    },
+    {
+      "id": "q093",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A quantity is shared in the ratio 3:5. If the total is 64, what is the larger share?",
+      "options": [
+        "24",
+        "32",
+        "40",
+        "48"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Total parts = 8; one part = 64÷8=8; larger share = 5×8=40."
+    },
+    {
+      "id": "q094",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: (15² − 9²) ÷ (15 − 9).",
+      "options": [
+        "18",
+        "21",
+        "24",
+        "27"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "15²−9²=225−81=144; denominator 6; 144÷6=24."
+    },
+    {
+      "id": "q095",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A value of 240 is reduced by 15%. What is the new value?",
+      "options": [
+        "196",
+        "200",
+        "204",
+        "216"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "15% of 240=36; 240−36=204."
+    },
+    {
+      "id": "q096",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: ⅔ × ¾ × 96.",
+      "options": [
+        "36",
+        "42",
+        "48",
+        "54"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "⅔×¾=½; half of 96 is 48."
+    },
+    {
+      "id": "q097",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "The average of 12, 18, 21, 25 and x is 20. Find x.",
+      "options": [
+        "20",
+        "22",
+        "24",
+        "26"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Required total = 5×20=100; known sum=76; x=24."
+    },
+    {
+      "id": "q098",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: 4(3² − 5) + 2³.",
+      "options": [
+        "20",
+        "24",
+        "28",
+        "32"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "3²−5=4; 4×4+8=24."
+    },
+    {
+      "id": "q099",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "A rectangle has length 12.5 cm and width 4 cm. Find its perimeter.",
+      "options": [
+        "25 cm",
+        "29 cm",
+        "33 cm",
+        "50 cm"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Perimeter = 2(l+w)=2(12.5+4)=33 cm."
+    },
+    {
+      "id": "q100",
+      "topic": "numerical-evaluation",
+      "type": "single",
+      "difficulty": 2,
+      "text": "Evaluate: (0.25)⁻¹ + 2.5 × 4 − 6.",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "0.25⁻¹=4; 2.5×4=10; 4+10−6=8."
+    }
+  ]
+});
